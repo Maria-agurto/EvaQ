@@ -1,8 +1,0 @@
-# Dependencias SOLO para la capa visual (src/ui/dashboard_visual.py).
-# El núcleo matemático y las pruebas NO requieren instalar nada externo (biblioteca estándar).
-
-matplotlib>=3.8.2          # Gráficos incrustados en el panel (red, series de tiempo, Hamming, Hasse)
-customtkinter>=5.2.2,<7    # Ventana moderna: deslizadores, tarjetas y pestañas (probado con 5.2.2 y 6.0.0)
-
-# customtkinter necesita tkinter. En Windows viene con el instalador de Python (python.org).
-# En Linux: sudo apt install python3-tk
