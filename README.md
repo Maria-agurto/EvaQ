@@ -27,9 +27,10 @@ python -m unittest discover -s tests -v        # pruebas automáticas
 python experimentos/experimento.py             # experimento Monte Carlo (genera experimento.json)
 pip install -r requirements.txt                # instala PySide6 y dependencias de interfaz
 python src/ui/dashboard_visual.py              # panel interactivo (requiere PySide6)
+```
 
 ## Estructura
-```
+
 EvaQ/
 ├── docs/            informe, presentación y figuras/
 ├── data/            escenarios y series de lluvia (ver data/README.md)
