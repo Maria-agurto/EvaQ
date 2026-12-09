@@ -19,18 +19,14 @@ La lógica vive **solo** en `src/sat_huaicos.py`; los archivos de `src/core/` so
 (una sola fuente de verdad).
 
 ## Cómo ejecutar (desde la raíz del repositorio)
-Requiere Python 3. El núcleo y las pruebas no necesitan instalar nada.
+Requiere Python 3. El núcleo y las pruebas no necesitan instalar nada; el panel interactivo requiere PySide6.
 
 ```bash
 python src/sat_huaicos.py                      # demostración completa por consola
 python -m unittest discover -s tests -v        # pruebas automáticas
 python experimentos/experimento.py             # experimento Monte Carlo (genera experimento.json)
-python src/ui/dashboard_visual.py              # panel interactivo (requiere pip install -r requirements.txt)
-```
-Panel interactivo (opcional): `pip install -r requirements.txt` y luego `python src/ui/dashboard_visual.py`.
-    Tiene deslizadores de lluvia, ruido del canal y Hamming activable, y 4 pestañas: red y evacuación,
-    alerta en el tiempo, telemetría Hamming y poset causal. Usa un botón «Avanzar 10 min» porque cada paso
-    hace avanzar el autómata (tiene memoria).
+pip install -r requirements.txt                # instala PySide6 y dependencias de interfaz
+python src/ui/dashboard_visual.py              # panel interactivo (requiere PySide6)
 
 ## Estructura
 ```
