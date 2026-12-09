@@ -60,5 +60,6 @@ Los archivos `.docx` y `.pptx` **no se fusionan** en Git: que solo una persona e
 - [x] Interfaz visual (panel customtkinter) · [ ] Escenario Chosica · [ ] Perfil de lluvia intermitente · [ ] Presentación (PPT)
 
 ## Integrantes
-- [completar]
-- [completar]
+-Agurto Chuye Maria Fernanda
+-Sanchez Ramos Franklin Moises
+
